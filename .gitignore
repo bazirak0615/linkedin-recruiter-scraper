@@ -1,0 +1,21 @@
+node_modules/
+.env
+.env.local
+.DS_Store
+
+# 수집 결과 (타인 개인정보 — 절대 커밋 금지)
+auto-results.json
+final-results.json
+serp-results.json
+serp-results.csv
+results.json
+results.csv
+
+# 로그
+auto-log.txt
+*.log
+
+# IDE / OS
+.idea/
+.vscode/
+.claude/
